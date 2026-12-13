@@ -1,1 +1,1 @@
-SELECT 55 AS answer;
+SELECT 41 AS answer;
