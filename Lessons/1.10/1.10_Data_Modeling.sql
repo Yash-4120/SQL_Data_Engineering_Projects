@@ -1,0 +1,3 @@
+SELECT *
+FROM INFORMATION_SCHEMA.TABLES
+WHERE table_catalog='data_jobs';
